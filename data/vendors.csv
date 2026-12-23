@@ -1,0 +1,61 @@
+vendor_id,vendor_name,state,category,pan
+V001,Sample Vendor 001,Delhi,Professional fees,SAMPA0000A
+V002,Sample Vendor 002,Maharashtra,Site maintenance,SAMPB0000A
+V003,Sample Vendor 003,Uttar Pradesh,Office supplies,SAMPC0000A
+V004,Sample Vendor 004,Uttar Pradesh,Technical services,SAMPD0000A
+V005,Sample Vendor 005,Karnataka,Site maintenance,SAMPE0000A
+V006,Sample Vendor 006,Karnataka,Professional fees,SAMPF0000A
+V007,Sample Vendor 007,Uttar Pradesh,Site maintenance,SAMPG0000A
+V008,Sample Vendor 008,Maharashtra,Office rent,SAMPH0000A
+V009,Sample Vendor 009,Uttar Pradesh,Professional fees,SAMPI0000A
+V010,Sample Vendor 010,Uttar Pradesh,Office supplies,SAMPJ0000A
+V011,Sample Vendor 011,Maharashtra,Site maintenance,SAMPK0000A
+V012,Sample Vendor 012,Karnataka,Site maintenance,SAMPL0000A
+V013,Sample Vendor 013,Uttar Pradesh,Office supplies,SAMPM0000A
+V014,Sample Vendor 014,Uttar Pradesh,Office supplies,SAMPN0000A
+V015,Sample Vendor 015,Karnataka,Office rent,SAMPO0000A
+V016,Sample Vendor 016,Uttar Pradesh,Professional fees,SAMPP0000A
+V017,Sample Vendor 017,Uttar Pradesh,Office supplies,SAMPQ0000A
+V018,Sample Vendor 018,Uttar Pradesh,Technical services,SAMPR0000A
+V019,Sample Vendor 019,Maharashtra,Professional fees,SAMPS0000A
+V020,Sample Vendor 020,Karnataka,Site maintenance,SAMPT0000A
+V021,Sample Vendor 021,Karnataka,Technical services,SAMPU0000A
+V022,Sample Vendor 022,Karnataka,Professional fees,SAMPV0000A
+V023,Sample Vendor 023,Uttar Pradesh,Office supplies,SAMPW0000A
+V024,Sample Vendor 024,Karnataka,Professional fees,SAMPX0000A
+V025,Sample Vendor 025,Delhi,Site maintenance,SAMPY0000A
+V026,Sample Vendor 026,Karnataka,Site maintenance,SAMPZ0000A
+V027,Sample Vendor 027,Karnataka,Site maintenance,SAMPA0000B
+V028,Sample Vendor 028,Karnataka,Professional fees,SAMPB0000B
+V029,Sample Vendor 029,Maharashtra,Office supplies,SAMPC0000B
+V030,Sample Vendor 030,Maharashtra,Technical services,SAMPD0000B
+V031,Sample Vendor 031,Maharashtra,Office supplies,SAMPE0000B
+V032,Sample Vendor 032,Maharashtra,Technical services,SAMPF0000B
+V033,Sample Vendor 033,Delhi,Professional fees,SAMPG0000B
+V034,Sample Vendor 034,Uttar Pradesh,Professional fees,SAMPH0000B
+V035,Sample Vendor 035,Uttar Pradesh,Office supplies,SAMPI0000B
+V036,Sample Vendor 036,Delhi,Office supplies,SAMPJ0000B
+V037,Sample Vendor 037,Maharashtra,Technical services,SAMPK0000B
+V038,Sample Vendor 038,Maharashtra,Technical services,SAMPL0000B
+V039,Sample Vendor 039,Karnataka,Site maintenance,SAMPM0000B
+V040,Sample Vendor 040,Uttar Pradesh,Office supplies,SAMPN0000B
+V041,Sample Vendor 041,Maharashtra,Professional fees,SAMPO0000B
+V042,Sample Vendor 042,Delhi,Professional fees,SAMPP0000B
+V043,Sample Vendor 043,Maharashtra,Office rent,SAMPQ0000B
+V044,Sample Vendor 044,Uttar Pradesh,Site maintenance,SAMPR0000B
+V045,Sample Vendor 045,Karnataka,Office supplies,SAMPS0000B
+V046,Sample Vendor 046,Delhi,Technical services,SAMPT0000B
+V047,Sample Vendor 047,Delhi,Office supplies,SAMPU0000B
+V048,Sample Vendor 048,Maharashtra,Office supplies,SAMPV0000B
+V049,Sample Vendor 049,Maharashtra,Site maintenance,SAMPW0000B
+V050,Sample Vendor 050,Uttar Pradesh,Technical services,SAMPX0000B
+V051,Sample Vendor 051,Maharashtra,Site maintenance,SAMPY0000B
+V052,Sample Vendor 052,Uttar Pradesh,Technical services,SAMPZ0000B
+V053,Sample Vendor 053,Karnataka,Office rent,SAMPA0000C
+V054,Sample Vendor 054,Delhi,Office rent,SAMPB0000C
+V055,Sample Vendor 055,Delhi,Site maintenance,SAMPC0000C
+V056,Sample Vendor 056,Maharashtra,Technical services,SAMPD0000C
+V057,Sample Vendor 057,Uttar Pradesh,Office supplies,SAMPE0000C
+V058,Sample Vendor 058,Uttar Pradesh,Office rent,SAMPF0000C
+V059,Sample Vendor 059,Uttar Pradesh,Professional fees,SAMPG0000C
+V060,Sample Vendor 060,Delhi,Professional fees,SAMPH0000C

@@ -1,0 +1,109 @@
+invoice_id,invoice_number,vendor_name,category,po_number,net_amount,gl_code,expected_gl,tds,expected_tds,tds_section,reasons
+1,INV-20000,Sample Vendor 040,Office supplies,PO10000,92217.04,620300,640100,0.0,0.0,None,GL code does not fit category
+5,INV-20004,Sample Vendor 034,Professional fees,PO10004,12790.3,620200,620200,1279.03,1279.03,194J,Price above order
+13,INV-20012,Sample Vendor 023,Office supplies,PO10012,497896.64,640100,640100,0.0,0.0,None,Billed more than received
+27,INV-20026,Sample Vendor 035,Office supplies,PO10026,470863.68,640100,640100,0.0,0.0,None,No matching order
+54,INV-20053,Sample Vendor 045,Office supplies,PO10053,55388.96,640100,640100,0.0,0.0,None,Nothing received
+56,INV-20055,Sample Vendor 052,Technical services,PO10055,47136.9,620300,620300,942.74,942.74,194J,Price above order
+64,INV-20063,Sample Vendor 013,Office supplies,PO10063,371827.5,640100,640100,0.0,0.0,None,Billed more than received
+69,INV-20068,Sample Vendor 041,Professional fees,PO10068,858120.2,620200,620200,85812.02,85812.02,194J,No matching order
+73,INV-20072,Sample Vendor 017,Office supplies,PO10072,472024.84,620200,640100,0.0,0.0,None,GL code does not fit category
+83,INV-20082,Sample Vendor 047,Office supplies,PO10082,761693.76,640100,640100,15233.88,0.0,None,TDS wrong for this service
+85,INV-20084,Sample Vendor 002,Site maintenance,PO10084,12582.75,610100,610100,251.66,251.66,194C,No matching order
+100,INV-20099,Sample Vendor 030,Technical services,PO10099,99252.24,620300,620300,1985.04,1985.04,194J,PAN does not match GSTIN
+104,INV-20103,Sample Vendor 018,Technical services,PO10103,145096.38,620300,620300,2901.93,2901.93,194J,Price above order
+105,INV-20104,Sample Vendor 032,Technical services,PO10104,33685.05,620300,620300,673.7,673.7,194J,No matching order
+107,INV-20106,Sample Vendor 023,Office supplies,PO10106,173434.17,640100,640100,0.0,0.0,None,GST amount or type wrong
+114,inv 20112,Sample Vendor 016,Professional fees,PO10112,167459.08,620200,620200,16745.91,16745.91,194J,Possible duplicate
+130,INV-20128,Sample Vendor 024,Professional fees,PO10128,138231.63,620200,620200,13823.16,13823.16,194J,Price above order
+142,INV-20140,Sample Vendor 021,Technical services,PO10140,722554.4,620300,620300,14451.09,14451.09,194J,GST amount or type wrong
+151,INV-20149,Sample Vendor 049,Site maintenance,PO10149,72686.0,610100,610100,1453.72,1453.72,194C,Billed more than received
+155,INV-20153,Sample Vendor 026,Site maintenance,PO10153,541344.0,610100,610100,10826.88,10826.88,194C,PAN does not match GSTIN
+156,INV-20154,Sample Vendor 006,Professional fees,PO10154,84513.99,620200,620200,8451.4,8451.4,194J,Nothing received
+168,INV-20166,Sample Vendor 020,Site maintenance,PO10166,18317.75,610100,610100,0.0,366.36,194C,TDS wrong for this service
+173,inv 20170,Sample Vendor 039,Site maintenance,PO10170,115850.15,610100,610100,2317.0,2317.0,194C,Possible duplicate
+183,INV-20180,Sample Vendor 016,Professional fees,PO10180,71636.76,620300,620200,7163.68,7163.68,194J,GL code does not fit category
+189,INV-20186,Sample Vendor 060,Professional fees,PO10186,47920.08,620200,620200,4792.01,4792.01,194J,GST amount or type wrong
+198,INV-20195,Sample Vendor 042,Professional fees,PO10195,97513.56,620200,620200,9751.36,9751.36,194J,Nothing received
+208,INV-20205,Sample Vendor 060,Professional fees,PO10205,15888.62,620200,620200,1588.86,1588.86,194J,PAN does not match GSTIN
+215,INV-20212,Sample Vendor 047,Office supplies,PO10212,21453.12,640100,640100,2145.31,0.0,None,TDS wrong for this service
+216,INV-20213,Sample Vendor 008,Office rent,PO10213,320079.76,640100,630100,32007.98,32007.98,194I,GL code does not fit category
+231,INV-20228,Sample Vendor 024,Professional fees,PO10228,16168.88,620200,620200,1616.89,1616.89,194J,PAN does not match GSTIN
+239,INV-20236,Sample Vendor 048,Office supplies,PO10236,43811.28,640100,640100,0.0,0.0,None,Billed more than received
+240,INV-20237,Sample Vendor 041,Professional fees,PO10237,717116.4,620200,620200,0.0,71711.64,194J,TDS wrong for this service
+241,INV-20238,Sample Vendor 015,Office rent,PO10238,77824.41,630100,630100,7782.44,7782.44,194I,Price above order
+256,INV-20253,Sample Vendor 053,Office rent,PO10253,185557.33,630100,630100,18555.73,18555.73,194I,Price above order
+266,INV-20263,Sample Vendor 013,Office supplies,PO10263,185738.8,640100,640100,0.0,0.0,None,PAN does not match GSTIN
+272,INV-20269,Sample Vendor 060,Professional fees,PO10269,85346.1,620200,620200,0.0,8534.61,194J,TDS wrong for this service
+286,INV-20283,Sample Vendor 013,Office supplies,PO10283,300960.66,640100,640100,0.0,0.0,None,PAN does not match GSTIN
+287,INV-20284,Sample Vendor 023,Office supplies,PO10284,86139.3,640100,640100,0.0,0.0,None,No matching order
+288,INV-20285,Sample Vendor 038,Technical services,PO10285,445896.87,620300,620300,8917.94,8917.94,194J,Nothing received
+291,INV-20288,Sample Vendor 051,Site maintenance,PO10288,529605.66,610100,610100,10592.11,10592.11,194C,PAN does not match GSTIN
+292,inv 20288,Sample Vendor 051,Site maintenance,PO10288,529605.66,610100,610100,10592.11,10592.11,194C,Possible duplicate
+331,inv 20326,Sample Vendor 060,Professional fees,PO10326,90340.36,620200,620200,9034.04,9034.04,194J,Possible duplicate
+353,INV-20348,Sample Vendor 054,Office rent,PO10348,251778.87,630100,630100,25177.89,25177.89,194I,Price above order
+372,INV-20367,Sample Vendor 041,Professional fees,PO10367,206948.0,620200,620200,20694.8,20694.8,194J,GST amount or type wrong
+377,INV-20372,Sample Vendor 032,Technical services,PO10372,459658.03,620300,620300,9193.16,9193.16,194J,Billed more than received
+383,INV-20378,Sample Vendor 056,Technical services,PO10378,29485.8,620200,620300,589.72,589.72,194J,GL code does not fit category
+394,INV-20389,Sample Vendor 051,Site maintenance,PO10389,614231.64,610100,610100,12284.63,12284.63,194C,Price above order
+405,INV-20400,Sample Vendor 039,Site maintenance,PO10400,65602.82,610100,610100,1312.06,1312.06,194C,Nothing received
+406,INV-20401,Sample Vendor 060,Professional fees,PO10401,257527.05,620200,620200,25752.71,25752.71,194J,Billed more than received
+408,INV-20403,Sample Vendor 015,Office rent,PO10403,319256.1,620300,630100,31925.61,31925.61,194I,GL code does not fit category
+412,INV-20407,Sample Vendor 016,Professional fees,PO10407,92571.4,620200,620200,9257.14,9257.14,194J,Billed more than received
+413,INV-20408,Sample Vendor 024,Professional fees,PO10408,402463.68,620200,620200,40246.37,40246.37,194J,No matching order
+415,INV-20410,Sample Vendor 039,Site maintenance,PO10410,7475.7,610100,610100,149.51,149.51,194C,Price above order
+416,INV-20411,Sample Vendor 037,Technical services,PO10411,92165.85,620300,620300,1843.32,1843.32,194J,Billed more than received
+430,INV-20425,Sample Vendor 017,Office supplies,PO10425,83186.48,620200,640100,0.0,0.0,None,GL code does not fit category
+434,INV-20429,Sample Vendor 007,Site maintenance,PO10429,437008.4,610100,610100,8740.17,8740.17,194C,Nothing received
+439,INV-20434,Sample Vendor 027,Site maintenance,PO10434,152287.3,610100,610100,3045.75,3045.75,194C,PAN does not match GSTIN
+446,inv 20440,Sample Vendor 025,Site maintenance,PO10440,173408.95,610100,610100,3468.18,3468.18,194C,Possible duplicate
+457,INV-20451,Sample Vendor 022,Professional fees,PO10451,326569.32,620200,620200,32656.93,32656.93,194J,GST amount or type wrong
+465,INV-20459,Sample Vendor 033,Professional fees,PO10459,31846.54,620200,620200,3184.65,3184.65,194J,Price above order
+466,INV-20460,Sample Vendor 006,Professional fees,PO10460,196637.96,620200,620200,19663.8,19663.8,194J,PAN does not match GSTIN
+473,INV-20467,Sample Vendor 008,Office rent,PO10467,119272.45,630100,630100,11927.25,11927.25,194I,Billed more than received
+499,INV-20493,Sample Vendor 001,Professional fees,PO10493,93005.95,620200,620200,1860.12,9300.6,194J,TDS wrong for this service
+502,INV-20496,Sample Vendor 056,Technical services,PO10496,219494.7,620300,620300,4389.89,4389.89,194J,Nothing received
+514,INV-20508,Sample Vendor 025,Site maintenance,PO10508,298231.0,610100,610100,5964.62,5964.62,194C,GST amount or type wrong
+533,INV-20527,Sample Vendor 039,Site maintenance,PO10527,60648.96,610100,610100,1212.98,1212.98,194C,No matching order
+553,INV-20547,Sample Vendor 027,Site maintenance,PO10547,177514.68,610100,610100,3550.29,3550.29,194C,No matching order
+556,inv 20549,Sample Vendor 025,Site maintenance,PO10549,12366.12,610100,610100,247.32,247.32,194C,Possible duplicate
+569,INV-20562,Sample Vendor 056,Technical services,PO10562,155509.83,620300,620300,3110.2,3110.2,194J,Nothing received
+570,INV-20563,Sample Vendor 035,Office supplies,PO10563,347122.5,640100,640100,0.0,0.0,None,Billed more than received
+579,INV-20572,Sample Vendor 055,Site maintenance,PO10572,219705.24,610100,610100,4394.1,4394.1,194C,Price above order
+586,INV-20579,Sample Vendor 060,Professional fees,PO10579,3684.95,620200,620200,0.0,368.5,194J,TDS wrong for this service
+587,INV-20580,Sample Vendor 016,Professional fees,PO10580,131332.3,620200,620200,13133.23,13133.23,194J,GST amount or type wrong
+610,INV-20603,Sample Vendor 048,Office supplies,PO10603,336948.64,610100,640100,0.0,0.0,None,GL code does not fit category
+622,INV-20615,Sample Vendor 038,Technical services,PO10615,99470.4,620300,620300,1989.41,1989.41,194J,Billed more than received
+631,INV-20624,Sample Vendor 034,Professional fees,PO10624,275256.4,620200,620200,27525.64,27525.64,194J,GST amount or type wrong
+635,INV-20628,Sample Vendor 056,Technical services,PO10628,252626.48,620300,620300,5052.53,5052.53,194J,Nothing received
+639,INV-20632,Sample Vendor 017,Office supplies,PO10632,44325.12,610100,640100,0.0,0.0,None,GL code does not fit category
+657,inv 20649,Sample Vendor 007,Site maintenance,PO10649,272102.4,610100,610100,5442.05,5442.05,194C,Possible duplicate
+678,INV-20670,Sample Vendor 050,Technical services,PO10670,369233.46,620300,620300,7384.67,7384.67,194J,GST amount or type wrong
+683,inv 20674,Sample Vendor 022,Professional fees,PO10674,71963.6,620200,620200,7196.36,7196.36,194J,Possible duplicate
+686,INV-20677,Sample Vendor 029,Office supplies,PO10677,310568.34,640100,640100,0.0,0.0,None,PAN does not match GSTIN
+701,INV-20692,Sample Vendor 026,Site maintenance,PO10692,556903.83,610100,610100,0.0,11138.08,194C,TDS wrong for this service
+705,INV-20696,Sample Vendor 042,Professional fees,PO10696,39854.8,620200,620200,0.0,3985.48,194J,TDS wrong for this service
+708,INV-20699,Sample Vendor 023,Office supplies,PO10699,491990.24,640100,640100,49199.02,0.0,None,TDS wrong for this service
+716,INV-20707,Sample Vendor 036,Office supplies,PO10707,80849.44,640100,640100,0.0,0.0,None,Billed more than received
+732,INV-20723,Sample Vendor 044,Site maintenance,PO10723,44705.1,610100,610100,894.1,894.1,194C,No matching order
+766,inv 20756,Sample Vendor 060,Professional fees,PO10756,542124.0,620200,620200,54212.4,54212.4,194J,Possible duplicate
+768,inv 20757,Sample Vendor 034,Professional fees,PO10757,196996.32,620200,620200,19699.63,19699.63,194J,Possible duplicate
+809,INV-20798,Sample Vendor 001,Professional fees,PO10798,73979.88,610100,620200,7397.99,7397.99,194J,GL code does not fit category
+827,INV-20816,Sample Vendor 010,Office supplies,PO10816,207878.67,640100,640100,0.0,0.0,None,PAN does not match GSTIN
+829,inv 20817,Sample Vendor 008,Office rent,PO10817,58474.92,630100,630100,5847.49,5847.49,194I,Possible duplicate
+850,INV-20838,Sample Vendor 026,Site maintenance,PO10838,172960.2,610100,610100,0.0,3459.2,194C,TDS wrong for this service
+861,INV-20849,Sample Vendor 003,Office supplies,PO10849,108680.13,640100,640100,0.0,0.0,None,PAN does not match GSTIN
+863,INV-20851,Sample Vendor 014,Office supplies,PO10851,255173.05,640100,640100,0.0,0.0,None,No matching order
+891,INV-20879,Sample Vendor 037,Technical services,PO10879,242874.7,620300,620300,4857.49,4857.49,194J,Nothing received
+896,INV-20884,Sample Vendor 034,Professional fees,PO10884,97223.6,620200,620200,9722.36,9722.36,194J,Price above order
+903,INV-20891,Sample Vendor 019,Professional fees,PO10891,46869.12,620200,620200,4686.91,4686.91,194J,No matching order
+904,INV-20892,Sample Vendor 042,Professional fees,PO10892,106180.36,630100,620200,10618.04,10618.04,194J,GL code does not fit category
+907,INV-20895,Sample Vendor 013,Office supplies,PO10895,558372.27,640100,640100,0.0,0.0,None,GST amount or type wrong
+916,INV-20904,Sample Vendor 043,Office rent,PO10904,632090.24,620300,630100,63209.02,63209.02,194I,GL code does not fit category
+918,inv 20905,Sample Vendor 026,Site maintenance,PO10905,356909.56,610100,610100,7138.19,7138.19,194C,Possible duplicate
+934,INV-20921,Sample Vendor 058,Office rent,PO10921,274041.0,630100,630100,27404.1,27404.1,194I,Nothing received
+950,INV-20937,Sample Vendor 042,Professional fees,PO10937,378169.17,620200,620200,37816.92,37816.92,194J,GST amount or type wrong
+951,INV-20938,Sample Vendor 044,Site maintenance,PO10938,588663.96,610100,610100,11773.28,11773.28,194C,No matching order
+982,INV-20969,Sample Vendor 016,Professional fees,PO10969,132192.73,620200,620200,0.0,13219.27,194J,TDS wrong for this service
+985,INV-20972,Sample Vendor 003,Office supplies,PO10972,107623.56,640100,640100,0.0,0.0,None,GST amount or type wrong
+1010,INV-20997,Sample Vendor 001,Professional fees,PO10997,298045.44,620200,620200,29804.54,29804.54,194J,Nothing received
